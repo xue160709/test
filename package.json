@@ -1,0 +1,21 @@
+{
+  "name": "bazi-tong",
+  "version": "1.0.0",
+  "description": "命理小白的第一款算命工具",
+  "main": "./out/main/main.js",
+  "scripts": {
+    "dev": "npx electron-vite dev",
+    "build": "npx electron-vite build",
+    "preview": "npx electron-vite preview"
+  },
+  "devDependencies": {
+    "electron": "^30.5.1",
+    "electron-vite": "^2.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "electron-log": "^5.0.0"
+  }
+}
